@@ -158,9 +158,13 @@ with st.form("purchase_form"):
 
     if submitted:
         if item.strip():
-            add_expense(date.today(), item, category, amount, "")
-            st.success("Purchase saved!")
-            st.rerun()
+            if rate is not None:
+                amount_myr= amount * rate
+                add_expense(date.today(), item, category, amount, "")
+                st.success("Purchase saved!")
+                st.rerun()
+            else:
+                st.error("Exchange rate unavailable")
         else:
             st.error("Please enter an item.")
 
