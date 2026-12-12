@@ -1,6 +1,6 @@
-Vietnam 🇻🇳,VND
 China 🇨🇳,CNY
-Japan 🇯🇵,JPY
-Thailand 🇹🇭,THB
+Hong Kong 🇭🇰, HKD
+Vietnam 🇻🇳,VND
 Singapore 🇸🇬,SGD
-United States 🇺🇸,USD
+Thailand 🇹🇭,THB
+Japan 🇯🇵,JPY
