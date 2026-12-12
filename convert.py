@@ -170,6 +170,7 @@ with st.form("purchase_form"):
 
 st.divider()
 
+#Expenses history section
 st.subheader("📊 Expense Summary")
 
 expenses = get_expenses()
@@ -180,6 +181,20 @@ st.metric("Total Spending", f"RM {total:.2f}")
 st.subheader("🧾 Purchase History")
 
 if expenses:
+    
+    #To download expenses history
+    csv_data = "Date,Description,Category,Amount (MYR)\n"
+
+    for row in expenses:
+        csv_data += f"{row[1]},{row[2]},{row[3]},{row[4]:.2f}\n"
+
+    st.download_button(
+        label="📥 Download Expense History",
+        data=csv_data,
+        file_name="travel_expense_history.csv",
+        mime="text/csv"
+    )
+    
     for row in expenses:
         col1,col2=st.columns([5,1])
 
