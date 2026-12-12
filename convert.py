@@ -145,7 +145,7 @@ def confirm_delete(expense_id, item):
 st.subheader("🛍️ Record Your Purchases")
 
 with st.form("purchase_form"):
-    item = st.text_input("What did you buy?")
+    item = st.text_input("Expenses description")
     
     amount = st.number_input(f"Amount {currency}", min_value=0.01, value=10.00)
     
