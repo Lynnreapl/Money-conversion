@@ -160,7 +160,7 @@ with st.form("purchase_form"):
         if item.strip():
             if rate is not None:
                 amount_myr= amount * rate
-                add_expense(date.today(), item, category, amount, "")
+                add_expense(date.today(), item, category, amount_myr, "")
                 st.success("Purchase saved!")
                 st.rerun()
             else:
